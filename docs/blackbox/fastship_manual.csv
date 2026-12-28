@@ -1,0 +1,11 @@
+TC,W,D,Member,Expected,Technique
+TC1,0.5,30,VIP,50 - (50 × 15%) = 42.50,Decision Table
+TC2,0.5,30,Normal,50 - (50 × 5%) = 47.50,Decision Table
+TC3,0.5,30,No,50 - 0 = 50,Decision Table
+TC4,3,100,VIP,(100 + 50) - (150 × 15%) = 127.50,Decision Table
+TC5,3,100,Normal,(100 + 50) - (150 × 5%) = 142.50,Decision Table
+TC6,3,100,No,(100 + 50) - 0 = 150,Decision Table
+TC7,7,300,VIP,(200 + 100) - (300 × 15%) = 255,Decision Table
+TC8,7,300,Normal,(200 + 100) - (300 × 5%) = 285,Decision Table
+TC9,15,600,No,(350 + 200) - 0 = 550,Decision Table
+TC10,15,600,VIP,(350 + 200) - (550 × 15%) = 467.50,Decision Table
